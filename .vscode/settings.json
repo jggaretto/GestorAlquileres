@@ -1,28 +1,3 @@
 {
-    "java.project.sourcePaths": [
-        "src",
-        "lib",
-        "test"
-    ],
-    "java.project.referencedLibraries": [
-        "lib/mysql-connector-j-9.7.0.jar",
-        "lib/junit-platform-console-standalone-6.1.0.jar",
-        "lib/jbcrypt-0.4.jar"
-    ],
-    "sqltools.connections": [
-        {
-            "mysqlOptions": {
-                "authProtocol": "default",
-                "enableSsl": "Disabled"
-            },
-            "ssh": "Disabled",
-            "previewLimit": 50,
-            "server": "localhost",
-            "port": 3306,
-            "driver": "MariaDB",
-            "name": "ProyectoABM",
-            "database": "proyecto_abm",
-            "username": "root"
-        }
-    ]
+    "java.debug.settings.onBuildFailureProceed": true
 }

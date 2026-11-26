@@ -1,0 +1,687 @@
+20/5/2026, 19:04 - ‎Matias Martínez creó el grupo "Grupo Programación".
+20/5/2026, 19:04 - ‎Matias Martínez te añadió
+20/5/2026, 19:13 - ‎Lucila Quiroga añadió a Brandon Iturra.
+20/5/2026, 19:18 - Matias Martínez: Ideas Generales:
+#Aplicación para municipalidad Usuarios:empleados
+#Sistema de Alquileres: Usuario: Inmobiliaria
+20/5/2026, 19:18 - Matias Martínez: Si tienen alguna idea pensada
+20/5/2026, 19:18 - Matias Martínez: Venid
+20/5/2026, 19:24 - ‎Matias Martínez cambió el ícono de este grupo.
+20/5/2026, 20:41 - Juan Cruz Garetto: El finde hacemos ds para organizar algunas cosas
+20/5/2026, 20:41 - Lucila Quiroga: Dale daleee
+20/5/2026, 20:41 - Lucila Quiroga: Hacemos el sistema de alquileres?
+20/5/2026, 20:42 - Juan Cruz Garetto: Vamos a tratar de coordinar un repo y separamos tareas
+20/5/2026, 20:42 - Juan Cruz Garetto: Es lo más seguro
+20/5/2026, 20:42 - Lucila Quiroga: Mejor sisi
+20/5/2026, 20:42 - Juan Cruz Garetto: Voy a ver si creo alguna base para empezar y lo mando para que vean que onda
+20/5/2026, 20:42 - Juan Cruz Garetto: Igual se pueden hacer miles de cosas ahí
+20/5/2026, 21:39 - Matias Martínez: bueno
+22/5/2026, 20:12 - Juan Cruz Garetto: @⁨Lucila Quiroga⁩ @⁨Brandon Iturra⁩ mañana pueden hacer ds? Digan algun horario y vemos como coordinamos
+22/5/2026, 20:12 - Juan Cruz Garetto: Vamos a hacer algunas cosas basicas igual para tenerlos todos
+22/5/2026, 20:13 - Lucila Quiroga: Holiii, mañana se me re complica porque viajo a san Luis todo el día
+22/5/2026, 20:14 - Brandon Iturra: que ondaa
+22/5/2026, 20:14 - Brandon Iturra: tipo 21hs en adelante puedo
+22/5/2026, 20:16 - Juan Cruz Garetto: Dale, capaz hacemos algo en esa hora con @⁨Martin Urtizberea⁩ y @⁨Matias Martínez⁩
+22/5/2026, 20:16 - Juan Cruz Garetto: No pasa nada, despues lo vemos
+22/5/2026, 20:17 - Brandon Iturra: si avisen y entro
+22/5/2026, 20:17 - Brandon Iturra: no tengo drama
+22/5/2026, 20:25 - Matias Martínez: tan tarde no puedo
+22/5/2026, 20:25 - Martin Urtizberea: Yo puedo a la siesta mañana
+22/5/2026, 20:25 - Lucila Quiroga: Y el domingo ?
+22/5/2026, 20:25 - Lucila Quiroga: A la tarde
+22/5/2026, 20:25 - Martin Urtizberea: Que hora?
+22/5/2026, 20:25 - Matias Martínez: Martin
+22/5/2026, 20:25 - Matias Martínez: no va poder.
+22/5/2026, 20:26 - Juan Cruz Garetto: Bueno, coordinen ustedes
+22/5/2026, 20:28 - Juan Cruz Garetto: Despues cuando llegue a mi depto les paso un diagrama de como mas o menos puede quedar el proyecto
+22/5/2026, 20:28 - Juan Cruz Garetto: Despues vamos a separar tareas
+22/5/2026, 22:01 - Juan Cruz Garetto: <Multimedia omitido>
+22/5/2026, 22:01 - Juan Cruz Garetto: algo asi puede que quede el proyecto
+22/5/2026, 22:01 - Juan Cruz Garetto: lo primero que vamos a hacer es el util/conexion. despues vemos
+22/5/2026, 22:14 - Juan Cruz Garetto: Pasenlo a .txt si no les abre
+22/5/2026, 22:32 - Brandon Iturra: hnoo lo podes pasar devuelta
+22/5/2026, 22:32 - Brandon Iturra: no me quiere cargar
+22/5/2026, 22:32 - Matias Martínez: <Multimedia omitido>
+26/5/2026, 11:00 - Matias Martínez: Hola
+26/5/2026, 11:00 - Matias Martínez: Después de programación
+26/5/2026, 11:00 - Matias Martínez: hacemos ds?
+26/5/2026, 11:04 - Martin Urtizberea: Si
+26/5/2026, 11:15 - Lucila Quiroga: Holi, sisi
+26/5/2026, 19:18 - Matias Martínez: Avisen cuando se conecten , me sali porque se me trabo la video llamada
+26/5/2026, 20:13 - Lucila Quiroga: Qué onda
+26/5/2026, 20:13 - Brandon Iturra: q ondaaa, yo no voy a poder unirme. Nosé si queda el sistema de Inmobiliaria? pero realice un txt con las entidades y atributos. Todavía no arme las relaciones, si quieren la paso y la ven... Pero si deciden elegir otro sistema no hay problema
+26/5/2026, 20:14 - Lucila Quiroga: Nos podemos unir ahora ? Porque sino a las 22 puedo recién
+26/5/2026, 20:14 - Matias Martínez: como quieran
+26/5/2026, 20:16 - Lucila Quiroga: Avisen yo estoy
+26/5/2026, 20:18 - Juan Cruz Garetto: A las 22
+26/5/2026, 20:20 - Martin Urtizberea: Avisen
+26/5/2026, 20:20 - Martin Urtizberea: A las 22 entonces
+26/5/2026, 20:21 - Juan Cruz Garetto: Si
+26/5/2026, 20:21 - Juan Cruz Garetto: Quiero probar docker si anda bien y lo usamos como servidor
+26/5/2026, 20:21 - Lucila Quiroga: Joya
+26/5/2026, 22:05 - Matias Martínez: Ya estamos
+26/5/2026, 22:05 - Brandon Iturra: yo estoy volviendo para mí casa
+26/5/2026, 22:05 - Brandon Iturra: si me aguanta me uno
+26/5/2026, 22:06 - Lucila Quiroga: Yo igual ya me conecto
+26/5/2026, 22:25 - Brandon Iturra: estoy
+26/5/2026, 22:26 - Matias Martínez: Pasa
+26/5/2026, 22:26 - Matias Martínez: tu ds
+26/5/2026, 22:28 - Brandon Iturra: BrandonIturra05
+26/5/2026, 22:30 - Matias Martínez: me sale que asi no es
+26/5/2026, 22:31 - Matias Martínez: mati0981
+26/5/2026, 22:31 - Matias Martínez: buscame vos si te sale
+26/5/2026, 22:31 - Brandon Iturra: okaa
+26/5/2026, 22:56 - Juan Cruz Garetto: Pasenme sus users de github
+26/5/2026, 23:22 - Brandon Iturra: BrandonIturra-Programador
+26/5/2026, 23:22 - Brandon Iturra: Fijate si sale
+26/5/2026, 23:37 - Juan Cruz Garetto: Ahi te lo pasé
+27/5/2026, 16:35 - Juan Cruz Garetto: Agregué un test para probar esta tarde o en ds la bd. Lo estuve viendo en mi compu y funciona bien, hay que ver que a todos les ande
+27/5/2026, 16:41 - Juan Cruz Garetto: Lo mas seguro es que usemos esto:
+27/5/2026, 16:41 - Juan Cruz Garetto: CREATE DATABASE IF NOT EXISTS proyecto_abm;
+USE proyecto_abm;
+
+CREATE TABLE IF NOT EXISTS propietarios (
+    id       INT AUTO_INCREMENT PRIMARY KEY,
+    nombre   VARCHAR(100) NOT NULL,
+    apellido VARCHAR(100) NOT NULL,
+    telefono VARCHAR(20),
+    email    VARCHAR(100)
+);
+
+CREATE TABLE IF NOT EXISTS inquilinos (
+    id       INT AUTO_INCREMENT PRIMARY KEY,
+    nombre   VARCHAR(100) NOT NULL,
+    apellido VARCHAR(100) NOT NULL,
+    dni      VARCHAR(20)  NOT NULL,
+    telefono VARCHAR(20)
+);
+
+CREATE TABLE IF NOT EXISTS propiedades (
+    id              INT AUTO_INCREMENT PRIMARY KEY,
+    direccion       VARCHAR(150) NOT NULL,
+    tipo            VARCHAR(50),
+    precio_mensual  DECIMAL(10,2),
+    disponible      BOOLEAN DEFAULT TRUE,
+    id_propietario  INT,
+    FOREIGN KEY (id_propietario) REFERENCES propietarios(id)
+);
+
+CREATE TABLE IF NOT EXISTS contratos (
+    id            INT AUTO_INCREMENT PRIMARY KEY,
+    fecha_inicio  DATE,
+    fecha_fin     DATE,
+    monto         DECIMAL(10,2),
+    id_inquilino  INT,
+    id_propiedad  INT,
+    FOREIGN KEY (id_inquilino) REFERENCES inquilinos(id),
+    FOREIGN KEY (id_propiedad) REFERENCES propiedades(id)
+);
+
+CREATE TABLE IF NOT EXISTS pagos (
+    id            INT AUTO_INCREMENT PRIMARY KEY,
+    mes           VARCHAR(20),
+    monto         DECIMAL(10,2),
+    estado        VARCHAR(20) DEFAULT 'Pendiente',
+    fecha_pago    DATE,
+    id_contrato   INT,
+    FOREIGN KEY (id_contrato) REFERENCES contratos(id)
+);
+27/5/2026, 16:41 - Juan Cruz Garetto: Eso lo vamos a tener todos en workbench
+27/5/2026, 16:43 - Brandon Iturra: vamos a utilizar una sola inmobiliaria?
+27/5/2026, 16:59 - Juan Cruz Garetto: Cómo una sola?
+27/5/2026, 17:00 - Brandon Iturra: osea no se van a registrar inmobiliarias
+27/5/2026, 17:01 - Brandon Iturra: solo vamos a usar una sola como intermedia?
+27/5/2026, 17:11 - Matias Martínez: Será 1 sola App
+27/5/2026, 17:11 - Matias Martínez: donde estén los propietarios
+27/5/2026, 17:11 - Matias Martínez: inquilinos
+27/5/2026, 17:11 - Matias Martínez: etc
+27/5/2026, 17:15 - Juan Cruz Garetto: .
+27/5/2026, 17:15 - Juan Cruz Garetto: <Multimedia omitido>
+27/5/2026, 17:16 - Brandon Iturra: sisi, ya entendí
+27/5/2026, 18:39 - Juan Cruz Garetto: CREATE DATABASE proyecto_abm;
+
+CREATE USER 'root'@'localhost' IDENTIFIED BY 'root123';
+
+GRANT ALL PRIVILEGES ON proyecto_abm.* TO 'root'@'localhost';
+
+FLUSH PRIVILEGES;
+27/5/2026, 18:40 - Juan Cruz Garetto: Codigo para crear la bd en workbench
+27/5/2026, 18:41 - Juan Cruz Garetto: ALTER USER 'root'@'localhost' IDENTIFIED BY 'root123';
+FLUSH PRIVILEGES;
+27/5/2026, 18:56 - Juan Cruz Garetto: En caso de ya tener un localhost en workbency
+27/5/2026, 19:03 - Juan Cruz Garetto: Verificar tabla:
+
+USE proyecto_abm;
+SELECT * FROM propietarios;
+28/5/2026, 00:02 - Brandon Iturra: cómo habían quedado las tareas?
+28/5/2026, 01:10 - Juan Cruz Garetto: Vos haces el modelo y el controlador del inquilino
+28/5/2026, 01:10 - Matias Martínez: lo mandaron al ds no?
+28/5/2026, 01:10 - Juan Cruz Garetto: Al modelo lo pueden hacer cuando quieran, solo necesitan ver las tablas de la base
+28/5/2026, 01:11 - Juan Cruz Garetto: Básicamente traducen el sql a java
+28/5/2026, 01:11 - Brandon Iturra: okey, con la base como hago lo guardo en un carpeta aparte no? porq si llego a subir los cambio vamos tener problema con los archivos de Sql
+28/5/2026, 01:11 - Brandon Iturra: o nada que ver?
+28/5/2026, 01:11 - Juan Cruz Garetto: Y el controlador pueden hacer pruebas en sus ramas
+28/5/2026, 01:11 - Juan Cruz Garetto: Nono, la base es tuya, no cambia en nada
+28/5/2026, 01:12 - Juan Cruz Garetto: Vos podes guardar lo que sea y eliminar (datos que entran) porque a los otros no afectan en nada
+28/5/2026, 01:12 - Juan Cruz Garetto: Solo el codigo de java afecta
+28/5/2026, 01:12 - Brandon Iturra: ahh bueno listo
+28/5/2026, 01:12 - Matias Martínez: cualquier cosa después seguimos haciendo ds
+28/5/2026, 01:13 - Matias Martínez: Xq yo también tengo q hacer la base
+28/5/2026, 01:13 - Juan Cruz Garetto: Si, despues hacemos y nos organizamos bien para trabajar con las ramas
+28/5/2026, 01:14 - Juan Cruz Garetto: <Multimedia omitido>
+28/5/2026, 19:44 - Juan Cruz Garetto: <Multimedia omitido>
+28/5/2026, 19:44 - Juan Cruz Garetto: despues les enseño como se hace, es una pavada
+28/5/2026, 19:57 - Juan Cruz Garetto: Tambien creo que vamos a tener que agregar otra carpeta que es el repository/ que aparece en el ejemplo del profe rodrigo y un posible login pero eso se lo vamos a preguntar a la otra profe la clase que viene
+28/5/2026, 20:09 - Lucila Quiroga: <Multimedia omitido>
+28/5/2026, 20:12 - Juan Cruz Garetto: Sisi, eso va a quedar en el informe porque es mas facil explicar la relación de las tablas
+28/5/2026, 20:14 - Lucila Quiroga: Sisi re
+28/5/2026, 20:14 - Lucila Quiroga: Nose cuando les pinta hacer ds así me explican de las ramas para hacer
+28/5/2026, 20:18 - Juan Cruz Garetto: <Multimedia omitido>
+28/5/2026, 20:20 - Juan Cruz Garetto: Capaz que el sabado, depende de los chicos
+28/5/2026, 20:21 - Lucila Quiroga: Okiii
+28/5/2026, 20:25 - Juan Cruz Garetto: <Multimedia omitido>
+29/5/2026, 17:12 - Juan Cruz Garetto: PASOS PARA TRABAJAR CON RAMAS:
+
+-Primero se crea la rama (en consola dentro de vsc):
+
+git checkout -b [nombre-rama]
+
+-Despues de crear la rama, se empezaria a escribir el codigo, hacer cambios, etc.
+-Al terminar, hacen lo siguiente:
+
+git add .
+git commit -m "comentario"
+git push origin [nombre-rama]
+git checkout main
+git merge [nombre-rama]
+git push origin main
+29/5/2026, 17:15 - Juan Cruz Garetto: No sé.
+29/5/2026, 17:18 - Matias Martínez: eu
+29/5/2026, 17:18 - Matias Martínez: el 17 se defiende esto
+29/5/2026, 17:18 - Juan Cruz Garetto: Los posibles nombres de ramas pueden ser nombre-carpeta/nombre-archivo. Ej, en mi caso: view/menu
+29/5/2026, 17:18 - Matias Martínez: 18 es analisis
+29/5/2026, 17:18 - Matias Martínez: 19 base de datos?
+29/5/2026, 17:18 - Juan Cruz Garetto: Capaz
+29/5/2026, 17:18 - Matias Martínez: 18 yo también tengo inglés
+29/5/2026, 17:19 - Lucila Quiroga: Crack
+30/5/2026, 20:14 - Juan Cruz Garetto: <Multimedia omitido>
+30/5/2026, 20:15 - Matias Martínez: si
+30/5/2026, 20:15 - Matias Martínez: En propiedades se puede poner un recuadro?
+30/5/2026, 20:15 - Matias Martínez: que sean separados en recuadros
+30/5/2026, 20:16 - Matias Martínez: Inmobiliaria 
+-----------
+Inquilinos
+-----------
+30/5/2026, 20:16 - Matias Martínez: aso
+30/5/2026, 20:18 - Juan Cruz Garetto: Un separador?
+30/5/2026, 20:19 - Juan Cruz Garetto: 
+30/5/2026, 20:21 - Juan Cruz Garetto: 
+30/5/2026, 20:21 - Matias Martínez: si
+30/5/2026, 20:21 - Matias Martínez: a no entonces esta bien
+30/5/2026, 20:21 - Matias Martínez: asi mg
+30/5/2026, 20:23 - Lucila Quiroga: Sisi quedó biennn
+30/5/2026, 20:23 - Lucila Quiroga: Ver que se le puede agregar en el espacio blanco
+30/5/2026, 20:30 - Martin Urtizberea: Muy bueno
+30/5/2026, 21:56 - Juan Cruz Garetto: <Multimedia omitido>
+30/5/2026, 21:56 - Juan Cruz Garetto: <Multimedia omitido>
+30/5/2026, 21:56 - Juan Cruz Garetto: <Multimedia omitido>
+30/5/2026, 21:57 - Juan Cruz Garetto: Cual fondo les gusta? los iconos dorados se ven un poco mejor para mi
+30/5/2026, 21:57 - Juan Cruz Garetto: que manera de gil laburar
+30/5/2026, 22:10 - Lucila Quiroga: Estaaaaaa
+30/5/2026, 22:10 - Lucila Quiroga: Crackkkkk
+30/5/2026, 22:17 - Martin Urtizberea: Este bancoo
+1/6/2026, 19:55 - Juan Cruz Garetto: Mañana despues de programacion pueden ds?
+1/6/2026, 19:55 - Juan Cruz Garetto: La idea es que ya arranquen con el modelo, yo voy a hacer el frame de propietarios
+1/6/2026, 19:56 - Juan Cruz Garetto: Tambien les voy a explicar la nueva carpeta que hay, que es repository
+1/6/2026, 19:57 - Juan Cruz Garetto: Pero eso lo vamos a ver bien el miercoles con la profe para ver si hace falta
+1/6/2026, 20:28 - Martin Urtizberea: De unaa
+2/6/2026, 14:30 - Lucila Quiroga: Puede ser tipo 22hs ?
+2/6/2026, 14:35 - Matias Martínez: Se eliminó este mensaje.
+2/6/2026, 14:35 - Matias Martínez: me confundi de chat
+2/6/2026, 14:54 - Matias Martínez: como quieran
+2/6/2026, 14:54 - Matias Martínez: yo seguor voy empezar antes
+2/6/2026, 14:54 - Matias Martínez: hacer la base de datos q ni he hecho
+2/6/2026, 14:57 - Juan Cruz Garetto: <Multimedia omitido>
+2/6/2026, 14:57 - Juan Cruz Garetto: Por si no pueden hacer ds
+2/6/2026, 14:58 - Lucila Quiroga: Dale dale joya, sisi yo me puse a estudiar un poco para probabilidad y estadística
+2/6/2026, 14:58 - Lucila Quiroga: Y ya ahí me pongo con esto a full
+2/6/2026, 14:59 - Juan Cruz Garetto: <Multimedia omitido>
+2/6/2026, 14:59 - Juan Cruz Garetto: Tip para hacer mas rápido el modelo
+2/6/2026, 15:49 - Matias Martínez: ok.
+2/6/2026, 15:49 - Matias Martínez: Dsp de programación.
+2/6/2026, 15:49 - Matias Martínez: Te metes al ds
+2/6/2026, 15:49 - Matias Martínez: Y me ayudas
+2/6/2026, 16:02 - Juan Cruz Garetto: Ok.
+3/6/2026, 19:09 - Matias Martínez: Hola
+3/6/2026, 19:10 - Matias Martínez: @⁨Lucila Quiroga⁩ @⁨Brandon Iturra⁩ yo dependo de sus actividades
+3/6/2026, 19:10 - Matias Martínez: en realidad de los tres junto a Martin pero más que todo de Luci por el ID de propietario
+3/6/2026, 19:10 - Matias Martínez: Cuando terminen lo suyo avísenme asi puedo importar lo mio en el panel
+3/6/2026, 19:11 - Lucila Quiroga: Sisi, hoy hago un poco
+3/6/2026, 19:11 - Lucila Quiroga: La verdad que estoy con probabilidad
+3/6/2026, 19:12 - Matias Martínez: buenop
+3/6/2026, 19:16 - Brandon Iturra: q ondaa, bueno más tarde me pongo y ya se los dejo listo
+3/6/2026, 19:35 - Matias Martínez: Literal la clase es como nos organizamos
+3/6/2026, 19:35 - Matias Martínez: Y que hemos hecho
+3/6/2026, 19:36 - Matias Martínez: Con un poco de diapositivas de como organizarnos
+3/6/2026, 20:04 - Matias Martínez: igual dijo que para la semana que viene tendríamos que tenerlo terminado
+3/6/2026, 20:04 - Matias Martínez: Y ella se fija q le falta o que arreglaría
+3/6/2026, 20:05 - Matias Martínez: Nos dijo que nos falta algún reporte
+3/6/2026, 20:05 - Martin Urtizberea: Ok
+3/6/2026, 20:31 - Juan Cruz Garetto: Igual si hizo falta
+3/6/2026, 20:31 - Juan Cruz Garetto: Porque fue tomando nota de todo lo que hicimos
+3/6/2026, 20:31 - Juan Cruz Garetto: Las tecnologias y eso
+3/6/2026, 20:32 - Juan Cruz Garetto: @⁨todos⁩ la logica dentro de cada panel se van a tener que encargar ustedes
+3/6/2026, 20:33 - Juan Cruz Garetto: O sea, para que el programa funcione, segun los que les corresponda. Van a tener que importar dentro de cada panel el modelo y el controlador que hicieron y añadir las funciones correspondientes
+3/6/2026, 20:40 - Matias Martínez: ok
+3/6/2026, 20:41 - Matias Martínez: yo hago eso y termino
+3/6/2026, 20:41 - Matias Martínez: salvo q la semana q viene me diga algo
+4/6/2026, 00:32 - Brandon Iturra: osea darle función a los eventos a eso te referís?
+4/6/2026, 00:38 - Juan Cruz Garetto: Si
+4/6/2026, 00:38 - Matias Martínez: Si,los paneles o "botones"
+4/6/2026, 00:39 - Matias Martínez: El frame q hizo el Juan,solo hizo la estética vos tocas algunos botones
+4/6/2026, 00:39 - Matias Martínez: Y no andan,tenemos q importar la lógica que hicimos
+4/6/2026, 00:40 - Brandon Iturra: buenoo
+4/6/2026, 00:40 - Matias Martínez: Por ejemplo en agregar,agregar propiedad lo q hice yo, se va conectar la lógica y va hacer q se guarde en la Base de datos <Se editó este mensaje.>
+4/6/2026, 00:43 - Matias Martínez: Cuando vayan a crear el archivo que va en repository, no pongan como yo que puse "PropiedadRepository.java"
+4/6/2026, 00:44 - Matias Martínez: Mandenle "PropiedadDAO.java"
+4/6/2026, 00:44 - Matias Martínez: Pero con su parte,es más prolijo
+4/6/2026, 00:44 - Matias Martínez: dsp lo cambio al mio
+4/6/2026, 18:14 - Juan Cruz Garetto: @⁨todos⁩ no se vayan a olvidar de sincronizar. Ya están todas las vistas cargadas, solo falta toda la logica. Despues de eso nos fijamos que ande toda la aplicación y le vamos haciendo retoques
+4/6/2026, 18:15 - Juan Cruz Garetto: Mañana seguramente me ponga a programar un login y un espacio donde van a ir reportes
+4/6/2026, 18:15 - Juan Cruz Garetto: Y con eso quedaría
+4/6/2026, 18:20 - Brandon Iturra: okaa
+5/6/2026, 01:11 - Brandon Iturra: che, mi módulo de Inquilinos ya está subido a la rama
+5/6/2026, 01:11 - Brandon Iturra: los demas archivos tambien, ya modifique el frame. Aunque me faltan algunas cosas
+5/6/2026, 01:28 - Matias Martínez: Buenísimo
+5/6/2026, 01:28 - Matias Martínez: mañana sincronizo
+5/6/2026, 13:11 - Martin Urtizberea: Ya subi mi parte, no se olviden de sincronizar
+5/6/2026, 13:12 - Martin Urtizberea: Para hacer las pruebas bien necesito los id ya creados
+5/6/2026, 13:33 - Brandon Iturra: Lo mio creo que quedo bien, pero ahora no puedo compilar. Hasta que llenen los archivos vacios, porque modificaron el MenuFrame
+5/6/2026, 13:39 - Brandon Iturra: Ahi subi la validacion de DNI duplicados.
+5/6/2026, 13:40 - Brandon Iturra: en sus esquema de la Bases de datos van a tener que agregar: 
+ ALTER TABLE inquilinos ADD UNIQUE (dni);
+5/6/2026, 13:40 - Brandon Iturra: porque en las tablas creada no estaba el UNIQUE, y dejaba cargar DNI duplicados.
+5/6/2026, 13:54 - Matias Martínez: bien
+5/6/2026, 13:54 - Matias Martínez: Yo tengo que esperar a que terminen todos también
+5/6/2026, 14:02 - Juan Cruz Garetto: Dale
+5/6/2026, 14:03 - Juan Cruz Garetto: Que archivos vacios?
+5/6/2026, 14:03 - Lucila Quiroga: Buenas , hoy ya subo lo mío
+5/6/2026, 17:43 - Brandon Iturra: recién me doy cuenta que no les cargue la rama al repositorio
+5/6/2026, 17:43 - Brandon Iturra: ahora llegó y lo hago
+5/6/2026, 17:57 - Juan Cruz Garetto: Acordate de sincronizar por las dudas, se subio un cambio en el menu para que no haya problemas con los estilos en cualquier sistema
+5/6/2026, 17:59 - Matias Martínez: si necesitan ayuda con algo
+5/6/2026, 17:59 - Matias Martínez: pregunten
+5/6/2026, 17:59 - Matias Martínez: y hacemos ds
+5/6/2026, 22:07 - Juan Cruz Garetto: Avisen si necesitan ayuda con algo
+6/6/2026, 19:19 - Juan Cruz Garetto: <Multimedia omitido>
+6/6/2026, 19:19 - Juan Cruz Garetto: Idea de login y reportes
+7/6/2026, 00:11 - Juan Cruz Garetto: Nadie esta tocando el menuframe? Pregunto por las dudas, eso solo lo tengo que tocar yo. Probablemente pase a ser un panel eso, al igual que el login y esten conectados a un MainFrame único, eso permite optimizar recursos
+7/6/2026, 00:40 - Martin Urtizberea: Yo no toque nada de eso
+7/6/2026, 00:40 - Matias Martínez: .
+7/6/2026, 00:42 - Brandon Iturra: yo creo q menos
+7/6/2026, 01:06 - Lucila Quiroga: Yo menos creo
+8/6/2026, 00:11 - Juan Cruz Garetto: Ya estan cargados en el main la seccion de reportes y un login mejor hecho
+8/6/2026, 00:12 - Matias Martínez: Bueno
+8/6/2026, 00:12 - Matias Martínez: q mas falta
+8/6/2026, 00:12 - Matias Martínez: ademas de lo mio
+8/6/2026, 00:13 - Juan Cruz Garetto: Tambien puse una carpeta llamada test/ que sirve para utilizar @test. Eso si quieren lo pueden probar tambien, capaz se lo pregunten en la expo
+8/6/2026, 00:13 - Juan Cruz Garetto: Lo pueden hacer con sus daos o con cualquier cosa que hicieron
+8/6/2026, 00:14 - Juan Cruz Garetto: Que brandon y lucila carguen sus ramas al main
+8/6/2026, 00:15 - Brandon Iturra: oka, ya lo agrego entonces
+8/6/2026, 00:17 - Juan Cruz Garetto: Tienen que sincronizar todo por las dudas
+8/6/2026, 00:17 - Juan Cruz Garetto: Antes de cargar, por si les sale algun error
+8/6/2026, 00:18 - Juan Cruz Garetto: CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50),
+    password VARCHAR(50),
+    rol VARCHAR(20)
+);
+
+INSERT INTO usuarios (username, password, rol) 
+VALUES ('admin', 'admin123', 'ADMIN');
+8/6/2026, 00:18 - Juan Cruz Garetto: Esto por si quieren testear el login
+8/6/2026, 00:19 - Juan Cruz Garetto: Esto para tener datos precargados en el proyecto: 
+INSERT INTO propietarios (nombre, apellido, telefono, email) VALUES
+('Carlos',  'Mendez',   '2657-401234', 'carlos.mendez@gmail.com'),
+('Laura',   'Figueroa', '2657-402345', 'lfigueroa@hotmail.com'),
+('Roberto', 'Salas',    '2657-403456', 'roberto.salas@gmail.com'),
+('Marta',   'Olivares', '2657-404567', 'marta.olivares@yahoo.com');
+
+INSERT INTO inquilinos (nombre, apellido, dni, telefono) VALUES
+('Sofia',     'Ramirez', '38120045', '2657-501111'),
+('Diego',     'Torres',  '35987654', '2657-502222'),
+('Valentina', 'Gomez',   '40234567', '2657-503333'),
+('Matias',    'Herrera', '33456789', '2657-504444'),
+('Lucia',     'Pereyra', '41876543', '2657-505555');
+
+INSERT INTO propiedades (direccion, tipo, precio_mensual, disponible, id_propietario) VALUES
+('Av. San Martin 1240',   'Departamento', 180000.00, 0, 1),
+('Urquiza 580',           'Casa',         220000.00, 0, 1),
+('Belgrano 374 - Piso 3', 'Departamento', 150000.00, 0, 2),
+('Italia 990',            'Casa',         260000.00, 0, 3),
+('Rivadavia 2100 - PB',   'Local',        310000.00, 0, 3),
+('Mitre 450',             'Departamento', 140000.00, 1, 4),
+('Espana 1800',           'Casa',         195000.00, 1, 4);
+
+INSERT INTO contratos (fecha_inicio, fecha_fin, monto, id_inquilino, id_propiedad) VALUES
+('2024-01-01', '2025-01-01', 180000.00, 1, 1),
+('2024-03-01', '2025-03-01', 220000.00, 2, 2),
+('2024-06-01', '2025-06-01', 150000.00, 3, 3),
+('2023-07-01', '2024-07-01', 260000.00, 4, 4),
+('2024-09-01', '2025-09-01', 310000.00, 5, 5);
+
+INSERT INTO pagos (mes, monto, estado, fecha_pago, id_contrato) VALUES
+('Enero 2024',     180000.00, 'Pagado', '2024-01-05', 1),
+('Febrero 2024',   180000.00, 'Pagado', '2024-02-04', 1),
+('Marzo 2024',     180000.00, 'Pagado', '2024-03-06', 1),
+('Abril 2024',     180000.00, 'Pagado', '2024-04-03', 1),
+('Mayo 2024',      180000.00, 'Pagado', '2024-05-07', 1),
+('Junio 2024',     180000.00, 'Pagado', '2024-06-05', 1),
+('Julio 2024',     180000.00, 'Pagado', '2024-07-04', 1),
+('Agosto 2024',    180000.00, 'Pagado', '2024-08-06', 1),
+('Septiembre 2024',180000.00, 'Pagado', '2024-09-04', 1),
+('Octubre 2024',   180000.00, 'Pagado', '2024-10-03', 1),
+('Noviembre 2024', 180000.00, 'Pagado', '2024-11-05', 1),
+('Diciembre 2024', 180000.00, 'Pagado', '2024-12-04', 1),
+
+('Marzo 2024',     220000.00, 'Pagado',    '2024-03-05', 2),
+('Abril 2024',     220000.00, 'Pagado',    '2024-04-04', 2),
+('Mayo 2024',      220000.00, 'Pagado',    '2024-05-06', 2),
+('Junio 2024',     220000.00, 'Pagado',    '2024-06-07', 2),
+('Julio 2024',     220000.00, 'Pagado',    '2024-07-05', 2),
+('Agosto 2024',    220000.00, 'Pagado',    '2024-08-05', 2),
+('Septiembre 2024',220000.00, 'Pagado',    '2024-09-06', 2),
+('Octubre 2024',   220000.00, 'Pagado',    '2024-10-04', 2),
+('Noviembre 2024', 220000.00, 'Pendiente', '2024-11-01', 2),
+('Diciembre 2024', 220000.00, 'Pendiente', '2024-12-01', 2),
+
+('Junio 2024',     150000.00, 'Pagado',    '2024-06-04', 3),
+('Julio 2024',     150000.00, 'Pagado',    '2024-07-03', 3),
+('Agosto 2024',    150000.00, 'Pagado',    '2024-08-07', 3),
+('Septiembre 2024',150000.00, 'Pagado',    '2024-09-05', 3),
+('Octubre 2024',   150000.00, 'Pagado',    '2024-10-02', 3),
+('Noviembre 2024', 150000.00, 'Pendiente', '2024-11-01', 3),
+
+('Julio 2023',     260000.00, 'Pagado', '2023-07-06', 4),
+('Agosto 2023',    260000.00, 'Pagado', '2023-08-04', 4),
+('Septiembre 2023',260000.00, 'Pagado', '2023-09-07', 4),
+('Octubre 2023',   260000.00, 'Pagado', '2023-10-05', 4),
+('Noviembre 2023', 260000.00, 'Pagado', '2023-11-03', 4),
+('Diciembre 2023', 260000.00, 'Pagado', '2023-12-06', 4),
+('Enero 2024',     260000.00, 'Pagado', '2024-01-04', 4),
+('Febrero 2024',   260000.00, 'Pagado', '2024-02-06', 4),
+('Marzo 2024',     260000.00, 'Pagado', '2024-03-07', 4),
+('Abril 2024',     260000.00, 'Pagado', '2024-04-05', 4),
+('Mayo 2024',      260000.00, 'Pagado', '2024-05-03', 4),
+('Junio 2024',     260000.00, 'Pagado', '2024-06-06', 4),
+
+('Septiembre 2024',310000.00, 'Pagado',    '2024-09-03', 5),
+('Octubre 2024',   310000.00, 'Pagado',    '2024-10-02', 5),
+('Noviembre 2024', 310000.00, 'Pendiente', '2024-11-01', 5),
+('Diciembre 2024', 310000.00, 'Pendiente', '2024-12-01', 5),
+('Enero 2025',     310000.00, 'Pendiente', '2025-01-01', 5);
+8/6/2026, 12:31 - Lucila Quiroga: A la noche hacemos ds y me ayuda el Mati a cargar las ramas porque no me quiero mandar alguna ajaja
+8/6/2026, 20:11 - Martin Urtizberea: Recien subimos unos cambios, sincronicen
+8/6/2026, 21:48 - Matias Martínez: PASOS PARA TRABAJAR CON RAMAS:
+
+-Primero se crea la rama (en consola dentro de vsc):
+
+git checkout -b [nombre-rama]
+
+-Despues de crear la rama, se empezaria a escribir el codigo, hacer cambios, etc.
+-Al terminar, hacen lo siguiente:
+
+git add .
+git commit -m "comentario"
+git push origin [nombre-rama]
+git checkout main
+git merge [nombre-rama]
+git push origin main
+8/6/2026, 22:47 - Matias Martínez: Hice un commit del nombre
+8/6/2026, 22:47 - Matias Martínez: de la carpeta dao
+8/6/2026, 23:04 - Matias Martínez: PS C:\Users\Matias\Desktop\GestorAlquileres>  & 'C:\Program Files\Java\jdk-21.0.10\bin\java.exe' '@C:\Users\Matias\AppData\Local\Temp\cp_awn76kkd6hdbd4wwhxfmi70d7.argfile' 'Main' 
+Exception in thread "AWT-EventQueue-0" java.lang.IllegalArgumentException: Invalid salt version
+        at org.mindrot.jbcrypt.BCrypt.hashpw(BCrypt.java:659)
+        at org.mindrot.jbcrypt.BCrypt.checkpw(BCrypt.java:764)
+        at repository.UsuarioDAO.validarLogin(UsuarioDAO.java:27)
+        at controller.LoginController.intentarAcceso(LoginController.java:51)
+        at controller.LoginController.lambda$0(LoginController.java:24)
+        at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+        at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+        at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+        at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+        at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+        at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+        at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+        at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+        at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+        at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+        at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+        at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+        at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+        at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+        at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+        at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+        at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+        at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+        at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+        at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+        at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+        at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+        at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+        at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+        at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+        at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+        at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+        at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+        at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+        at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+        at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+        at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+        at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+        at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+        at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+8/6/2026, 23:14 - Martin Urtizberea: Buenas, le agregue seguridad a la contraseña del proyecto, tienen que modificar la tabla usuarios en la bd
+Este codigo por si no crearon la tabla usuario todavia:
+CREATE TABLE IF NOT EXISTS usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    rol VARCHAR(20) NOT NULL
+);
+
+Este codigo por si ya la crearon:
+ALTER TABLE usuarios
+MODIFY password VARCHAR(255) NOT NULL;
+
+Y este codigo para modificar o crear el usuario y contraseña:
+INSERT INTO usuarios (username, password, rol)
+VALUES ('admin', '$2a$10$C0Q.mWVwoORMJrQj8.dIzO9RAiCWtX.rGEN48qICj2l1VSF0rT22i', 'ADMIN')
+ON DUPLICATE KEY UPDATE
+    password = VALUES(password),
+    rol = VALUES(rol);
+10/6/2026, 11:56 - Juan Cruz Garetto: @⁨Lucila Quiroga⁩ o @⁨Brandon Iturra⁩ van hoy a programación?
+10/6/2026, 12:03 - Lucila Quiroga: Yesss
+10/6/2026, 12:07 - Juan Cruz Garetto: Joya, lleva la compu por si la profe quiere ver como venimos con el trabajo
+10/6/2026, 12:07 - Juan Cruz Garetto: Llevaría la mia pero esta rota
+10/6/2026, 12:08 - Lucila Quiroga: Dale dale
+10/6/2026, 12:08 - Brandon Iturra: sisi
+10/6/2026, 12:10 - Juan Cruz Garetto: Pudiste encriptar la clave del usuario?
+10/6/2026, 12:10 - Juan Cruz Garetto: Cualquier cosa usa esto
+10/6/2026, 12:11 - Juan Cruz Garetto: Si ya tenes el usuario dropea la tabla porque vas a tener errores, y de ahi la creas nuevamente con el primer codigo sql y el ultimo del msj del martin
+10/6/2026, 12:12 - Juan Cruz Garetto: De ultima lo vemos en la clase
+10/6/2026, 12:13 - Brandon Iturra: sisi
+10/6/2026, 12:13 - Brandon Iturra: anoche lo deje listo
+10/6/2026, 12:17 - Juan Cruz Garetto: Buenísimo
+13/6/2026, 16:23 - Juan Cruz Garetto: Avisen cuando pueden hacer el informe y vemos que mas agregamos al proyecto
+13/6/2026, 16:23 - Juan Cruz Garetto: Coordinamos y lo hacemos todo en un dia si es posible, tenemos hasta el martes
+13/6/2026, 16:23 - Lucila Quiroga: Yo mañana estoy o el lunes
+13/6/2026, 16:24 - Matias Martínez: yo ahora puedo
+13/6/2026, 16:24 - Lucila Quiroga: Toda la tarde al pedo
+13/6/2026, 16:24 - Matias Martínez: bueno mañana veo si puedo tmb
+13/6/2026, 16:26 - Lucila Quiroga: Entro a trabajar a las 20 por eso a la tarde estoy
+13/6/2026, 20:51 - Brandon Iturra: q ondaa
+13/6/2026, 20:51 - Brandon Iturra: cuando hacen discord?
+13/6/2026, 20:58 - Lucila Quiroga: Mañana a la tarde nose quienes pueden
+13/6/2026, 20:59 - Brandon Iturra: okaa
+13/6/2026, 20:59 - Brandon Iturra: los cambios no los subí todavía, le había agregado busca por DNI y nombre completo
+13/6/2026, 21:45 - Martin Urtizberea: Sincronicen cambios xq hoy movi los paneles
+13/6/2026, 21:52 - Lucila Quiroga: Joyaaa
+13/6/2026, 21:52 - Lucila Quiroga: Yo me olvidé de subir el dni
+13/6/2026, 21:52 - Lucila Quiroga: Mañana lo subo
+14/6/2026, 11:55 - Matias Martínez: Le quite el estado disponible que estaba raro
+14/6/2026, 11:55 - Matias Martínez: Y tmb puse para que busque por id,dirección, etc
+14/6/2026, 11:56 - Matias Martínez: ahora voy a subir las cosas
+14/6/2026, 11:56 - Matias Martínez: Lo que si, no sé si podra modificarse. Cuando vos por ejemplo escribiste lo que queres buscar y apretas enter no funciona. Si o si hay que apretar buscar. Eso se podra modificar dsp?
+14/6/2026, 12:17 - Matias Martínez: Ya pueden sincronizar
+14/6/2026, 15:22 - Juan Cruz Garetto: Al ingresar con el login se puede creo, asi que sí
+14/6/2026, 15:22 - Juan Cruz Garetto: No sé con el resto
+14/6/2026, 15:24 - Juan Cruz Garetto: Hagan las modificaciones que sean necesarias, metan mano y fíjense que ande, lo que se les ocurra suma
+14/6/2026, 16:09 - Lucila Quiroga: Qué onda ?
+14/6/2026, 16:09 - Lucila Quiroga: Están para hacer ds ?
+14/6/2026, 16:41 - Juan Cruz Garetto: Al final no puedo conectarme, si pueden ustedes estaría bueno
+14/6/2026, 16:48 - Lucila Quiroga: Yo ahora toy
+14/6/2026, 16:53 - Juan Cruz Garetto: <Multimedia omitido>
+14/6/2026, 16:59 - Lucila Quiroga: Dale dale
+14/6/2026, 17:00 - Martin Urtizberea: Mañana pueden?
+14/6/2026, 17:00 - Lucila Quiroga: Sisi
+14/6/2026, 17:01 - Martin Urtizberea: De una, si pueden mañana mejor o hoy capaz a la noche pero no se
+15/6/2026, 13:05 - Matias Martínez: Hola,ahora a la siesta pueden hacer ds,asi explicamos que hacemos en la base de datos @⁨Lucila Quiroga⁩ @⁨Brandon Iturra⁩
+15/6/2026, 14:24 - Brandon Iturra: 17hs puede ser?
+15/6/2026, 14:25 - Martin Urtizberea: Yo puedo
+15/6/2026, 14:25 - Lucila Quiroga: Yo también
+15/6/2026, 14:31 - Matias Martínez: tmb
+15/6/2026, 17:10 - Matias Martínez: Mi gente
+15/6/2026, 17:10 - Matias Martínez: Ya hice eso del Sql
+15/6/2026, 17:11 - Lucila Quiroga: Yo tengo lo mío
+15/6/2026, 17:11 - Matias Martínez: Lo descargue en forma de pdf
+15/6/2026, 17:11 - Matias Martínez: pero lo mejor será subirlo en forma de readme
+15/6/2026, 17:11 - Lucila Quiroga: Ds ?
+15/6/2026, 17:12 - Matias Martínez: <Multimedia omitido>
+15/6/2026, 17:12 - Brandon Iturra: que tenemos q hacer de eso?
+15/6/2026, 17:14 - Matias Martínez: no se,tendríamos que hacer el informe
+15/6/2026, 17:14 - Lucila Quiroga: Si por eso
+15/6/2026, 17:15 - Matias Martínez: Estoy enfermo
+15/6/2026, 17:15 - Lucila Quiroga: Bueno sino pasen su parte
+15/6/2026, 17:15 - Lucila Quiroga: Y lo voy haciendo
+15/6/2026, 17:15 - Matias Martínez: si no, nos conectamos mas tarde
+15/6/2026, 17:16 - Matias Martínez: Igual la profe ya aviso. Nosotros estaríamos más avanzados,si explicamos algo de código, bien, cosas rápidas xq dijo que ya no vamos hablar de codear <Se editó este mensaje.>
+15/6/2026, 17:17 - Brandon Iturra: ahí está todo, o tengo q hacer lo mío aparte?
+15/6/2026, 17:19 - Juan Cruz Garetto: Al informe lo hago yo rápido y lo paso por aca y despues le cambiamos las cosas que hagan falta, no tenemos tiempo para coordinarlo entre todos
+15/6/2026, 17:20 - Juan Cruz Garetto: Necesito sus nombres completos y dni
+15/6/2026, 17:18 - Matias Martínez: esta resumidamente todo lo que hicimos en nuestra base de datos. Por ejemplo ahi resumido dice "tabla propieades" que es mi parte. Yo después voy explicar asi muy corto que es la tabla esa propiedades y xq la puse y para que
+15/6/2026, 17:18 - Martin Urtizberea: Hacemos ds mas tarde entonces?
+15/6/2026, 17:19 - Brandon Iturra: ahh buenoo
+15/6/2026, 17:19 - Lucila Quiroga: Claro eso falta explicar para que sirve y porque la usamos
+15/6/2026, 17:19 - Matias Martínez: <Multimedia omitido>
+15/6/2026, 17:19 - Brandon Iturra: entonces me guío de ahí
+15/6/2026, 17:19 - Matias Martínez: <Multimedia omitido>
+15/6/2026, 17:20 - Martin Urtizberea: Tenemos 20 min nomas, hay que aprenderse cosas teoricas que hayan usado en su codigo, por ejemplo si usaron encapsulacion y explicar en que parte
+15/6/2026, 17:20 - Martin Urtizberea: Pero tiene que ser corto
+15/6/2026, 17:21 - Matias Martínez: Martínez Matías Fabián 46.181.237
+15/6/2026, 17:21 - Martin Urtizberea: Martin Alejandro Urtizberea - 44.994.405
+15/6/2026, 17:22 - Brandon Iturra: Brandon Ezequiel Iturra - 44395331
+15/6/2026, 17:22 - Lucila Quiroga: El informe necesita Índice - Descripción del proyecto- Metodología del desarrollo- Arquitectura del sistema - Base de datos - los módulos de cada uno - conclusión
+15/6/2026, 17:22 - Lucila Quiroga: Lucila Anahí Quiroga- 46933766
+15/6/2026, 17:22 - Lucila Quiroga: Y te paso mi parte
+15/6/2026, 17:22 - Matias Martínez: <Multimedia omitido>
+15/6/2026, 17:23 - Juan Cruz Garetto: Lo tenes avanzado de forma general? De última lo completas vos si queres
+15/6/2026, 17:24 - Juan Cruz Garetto: Con que uno lo haga
+15/6/2026, 17:24 - Lucila Quiroga: Si yo no tengo drama
+15/6/2026, 17:24 - Lucila Quiroga: Despues lo mando y me dicen que hay que modificar
+15/6/2026, 17:25 - Lucila Quiroga: Ah una pregunta, ustedes ven lo que modifique ayer ?
+15/6/2026, 17:25 - Lucila Quiroga: Lo del Dni
+15/6/2026, 17:25 - Juan Cruz Garetto: Juan Cruz Garetto - 44954668
+15/6/2026, 17:25 - Juan Cruz Garetto: Yo todavia no cargue nada
+15/6/2026, 17:25 - Matias Martínez: no me fije de vuelta
+15/6/2026, 17:26 - Matias Martínez: ya no anda el proyecto
+15/6/2026, 17:34 - Juan Cruz Garetto: Enseguida me pongo a tocar algunas cosas del proyecto, nada funcional solo estético
+15/6/2026, 17:34 - Juan Cruz Garetto: Al infome una vez que lo tengas en si, le vamos agregando cosas, si mas tarde estas lo vemos @⁨Lucila Quiroga⁩ o mañana de última
+15/6/2026, 17:56 - Juan Cruz Garetto: Ahi me fije y no
+15/6/2026, 17:57 - Matias Martínez: están en el git pero le tira un error en el merge
+15/6/2026, 17:57 - Matias Martínez: osea si te fijas en el git hub sale q esta su cambio
+15/6/2026, 17:58 - Juan Cruz Garetto: Su rama?
+15/6/2026, 17:58 - Matias Martínez: que hizo un cambio
+15/6/2026, 18:00 - Brandon Iturra: en la rama aparece
+15/6/2026, 18:00 - Juan Cruz Garetto: Claro eso pregunté
+15/6/2026, 18:00 - Juan Cruz Garetto: En el main no hay mada
+15/6/2026, 18:00 - Juan Cruz Garetto: Nada*
+15/6/2026, 18:00 - Juan Cruz Garetto: Hay que hacer merge
+15/6/2026, 18:00 - Juan Cruz Garetto: Despues lo vemos
+15/6/2026, 18:00 - Lucila Quiroga: Oki
+15/6/2026, 18:22 - Lucila Quiroga: Esto lo agregó completo ?
+15/6/2026, 18:26 - Juan Cruz Garetto: Es una guia de como usar la base, no creo que sea necesario
+15/6/2026, 18:28 - Juan Cruz Garetto: <Multimedia omitido>
+15/6/2026, 18:28 - Lucila Quiroga: Ah dale dale
+15/6/2026, 18:29 - Lucila Quiroga: También iba a subir la imagen de la relaciones
+15/6/2026, 20:57 - Juan Cruz Garetto: @⁨Lucila Quiroga⁩ en tu rama hiciste algun cambio en el panel de propietarios?
+15/6/2026, 20:59 - Lucila Quiroga: Sisi había sumado dni
+15/6/2026, 20:59 - Lucila Quiroga: Pero como no se sube nose que onda
+15/6/2026, 21:06 - Juan Cruz Garetto: Me podes pasar que es lo pasa? Cuando tengas tiempo o lo vemos en ds
+15/6/2026, 21:07 - Juan Cruz Garetto: <Multimedia omitido>
+15/6/2026, 21:07 - Juan Cruz Garetto: @⁨todos⁩
+15/6/2026, 21:09 - Lucila Quiroga: Sisi, si queres me uno a ds
+15/6/2026, 21:09 - Lucila Quiroga: Nose si podes ahora
+15/6/2026, 21:11 - Juan Cruz Garetto: Dale ahi me conecto, bancame un segundo
+15/6/2026, 21:17 - Lucila Quiroga: Voyyy
+15/6/2026, 22:04 - Juan Cruz Garetto: Despues sincronicen, hay cambios nuevos
+15/6/2026, 22:27 - Lucila Quiroga: <Multimedia omitido>
+15/6/2026, 23:49 - Brandon Iturra: podrías agregarle una sección de la arquitectura MVC
+15/6/2026, 23:49 - Brandon Iturra: y para mí quedaría bien si agregamos captura del proyecto
+15/6/2026, 23:50 - Brandon Iturra: nosé q opinan?
+15/6/2026, 23:50 - Lucila Quiroga: Sii yo había pensado lo mismo
+15/6/2026, 23:51 - Lucila Quiroga: Pero cuando fui a ver lo que había visto la profe no decía nada de eso no lo puse
+15/6/2026, 23:51 - Lucila Quiroga: Mañana lo agrego
+15/6/2026, 23:51 - Lucila Quiroga: Si quieren me pasan un poquito del módulo que les tocó
+15/6/2026, 23:52 - Lucila Quiroga: De su control, modelo, vista
+16/6/2026, 00:18 - Juan Cruz Garetto: Sí, creo que si habia que agregarle
+16/6/2026, 00:24 - Lucila Quiroga: Mañana a la mañana lo hago
+16/6/2026, 14:23 - Juan Cruz Garetto: Hoy cuando puedan hacemos ds para coordinar el tema de la exposición, que vamos a decir, en que orden y así
+16/6/2026, 14:24 - Juan Cruz Garetto: Porque no es mucho el tiempo y vamos a tratar de hablar todos lo justo sin pasarnos
+16/6/2026, 14:24 - Lucila Quiroga: Dale dale mortal
+16/6/2026, 14:24 - Lucila Quiroga: Yo en un toque ya termino el informe
+16/6/2026, 14:25 - Matias Martínez: dijo q se lo mandemos al correo
+16/6/2026, 14:25 - Juan Cruz Garetto: Impreso no?
+16/6/2026, 14:25 - Matias Martínez: no
+16/6/2026, 14:25 - Lucila Quiroga: Y me ayudan con la base de datos
+16/6/2026, 14:26 - Lucila Quiroga: Que tengo lío
+16/6/2026, 14:26 - Juan Cruz Garetto: Ok.
+16/6/2026, 14:26 - Juan Cruz Garetto: Sisi, tenemos que tener una compu lista con todo y esa es la tuya
+16/6/2026, 14:26 - Lucila Quiroga: Joya
+16/6/2026, 14:27 - Lucila Quiroga: Tipo 17 si están lo hacemos mejor
+16/6/2026, 14:27 - Juan Cruz Garetto: Dale dale
+16/6/2026, 17:10 - Martin Urtizberea: Vamos a hacer ds?
+16/6/2026, 17:12 - Matias Martínez: yo tengo q modificar cosas del informe
+16/6/2026, 17:13 - Juan Cruz Garetto: Cuando quieran
+16/6/2026, 17:13 - Lucila Quiroga: Yo estoy
+16/6/2026, 17:13 - Juan Cruz Garetto: Dijo que lo estaba terminando
+16/6/2026, 17:13 - Lucila Quiroga: Banca que ya mandó otro
+16/6/2026, 17:13 - Lucila Quiroga: Sisi
+16/6/2026, 17:13 - Matias Martínez: a bueno
+16/6/2026, 17:14 - Matias Martínez: xq tengo q eliminar cosas ponele eso que dice estado de disponibilidad, no tiene lo borre
+16/6/2026, 17:14 - Matias Martínez: Y dsp el buscar también tiene mas cosas ademas se dirección y tipo
+16/6/2026, 17:15 - Juan Cruz Garetto: Bueno, digan y me conecto
+16/6/2026, 17:15 - Juan Cruz Garetto: Ok?
+16/6/2026, 17:21 - Juan Cruz Garetto: Ahora voy
+16/6/2026, 17:23 - Martin Urtizberea: Ahi entro
+16/6/2026, 17:31 - Lucila Quiroga: @⁨Brandon Iturra⁩
+16/6/2026, 17:34 - Martin Urtizberea: @⁨Matias Martínez⁩
+16/6/2026, 17:34 - Martin Urtizberea: Vos no hiciste cambios?
+16/6/2026, 17:34 - Matias Martínez: nop
+16/6/2026, 17:34 - Matias Martínez: hice los 2 últimos
+16/6/2026, 17:34 - Matias Martínez: pero hace días
+16/6/2026, 17:35 - Martin Urtizberea: Entra a ds
+16/6/2026, 17:35 - Matias Martínez: no puedo
+16/6/2026, 17:35 - Matias Martínez: a ver me meto por el celu
+16/6/2026, 17:35 - Matias Martínez: invitenme
+16/6/2026, 17:36 - Martin Urtizberea: Aceptame
+16/6/2026, 17:36 - Matias Martínez: ya te acepte
+16/6/2026, 17:36 - Martin Urtizberea: Ahi esta
+16/6/2026, 18:49 - Brandon Iturra: q ondaa, como se organizaron?
+16/6/2026, 18:56 - Lucila Quiroga: <Multimedia omitido>
+16/6/2026, 18:57 - Lucila Quiroga: falta las imagenes y que cada uno edite su parte
+16/6/2026, 18:57 - Lucila Quiroga: pero avisen asi despues unimos todo en uno
+17/6/2026, 11:29 - Martin Urtizberea: <Multimedia omitido>
+17/6/2026, 12:09 - Juan Cruz Garetto: @⁨Lucila Quiroga⁩ sincroniza los últimos cambios, es un agregado extra
+17/6/2026, 12:09 - Juan Cruz Garetto: Y ya estaría
+26/11/2026, 15:54 - Eliminaste el ícono de este grupo.
